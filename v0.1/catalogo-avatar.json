@@ -1,0 +1,40 @@
+{
+  "versao": "0.1",
+  "data": "2026-11-15",
+  "origem": "Gustavo com o Claude dele, no Blender (MakeHuman/MPFB2). Ver LEIA-ME-integracao.md.",
+  "esqueleto": "mixamo (nomes de ossos mixamorig:*), igual nos 6 avatares; animações do Mixamo encaixam direto",
+  "bases": [
+    { "id": "F_afro",  "arquivo": "Viva_F.glb",      "corpo": "F", "rosto": "afro",     "cabelo_padrao": "afro_curto",   "cor_cabelo_padrao": "preto" },
+    { "id": "F_asia",  "arquivo": "Viva_F_asia.glb", "corpo": "F", "rosto": "asiatico", "cabelo_padrao": "rabo_cavalo",  "cor_cabelo_padrao": "preto" },
+    { "id": "F_euro",  "arquivo": "Viva_F_euro.glb", "corpo": "F", "rosto": "europeu",  "cabelo_padrao": "rabo_cavalo",  "cor_cabelo_padrao": "loiro" },
+    { "id": "M_euro",  "arquivo": "Viva_M_euro.glb", "corpo": "M", "rosto": "europeu",  "cabelo_padrao": "longo_cacheado", "cor_cabelo_padrao": "castanho_acobreado", "barba_padrao": "cheia_curta" },
+    { "id": "M_afro",  "arquivo": "Viva_M_afro.glb", "corpo": "M", "rosto": "afro",     "cabelo_padrao": "curto_penteado", "cor_cabelo_padrao": "preto" },
+    { "id": "M_asia",  "arquivo": "Viva_M_asia.glb", "corpo": "M", "rosto": "asiatico", "cabelo_padrao": "curto",        "cor_cabelo_padrao": "preto" }
+  ],
+  "personalizacao": {
+    "regra": "Toda base aceita todo corte, toda cor de cabelo e toda cor de roupa. A pessoa escolhe a gosto, no cadastro e no Perfil › Ajustar o avatar.",
+    "corpo": ["F", "M"],
+    "rosto": ["afro", "asiatico", "europeu"],
+    "tom_de_pele": { "observacao": "cada rosto vem com o seu tom; ajuste fino do tom fica para a próxima versão" },
+    "cabelo_feminino": ["afro_curto", "chanel", "chanel_reto", "tranca", "longo", "rabo_cavalo", "coque", "curto_1", "curto_2", "curto_3", "curto_4", "longo_cacheado"],
+    "cabelo_masculino": ["curto", "curto_penteado", "curto_2", "curto_3", "raspado_lateral", "longo", "longo_cacheado", "afro_curto"],
+    "cores_de_cabelo": {
+      "preto": "#1A1412", "castanho": "#4A2E1E", "castanho_acobreado": "#4E2C14", "loiro": "#C9A066", "ruivo": "#8E3A1C", "grisalho": "#9A9590"
+    },
+    "barba": ["sem", "por_fazer", "rala", "cheia_curta", "cavanhaque", "viking"],
+    "bigode": ["sem", "fino", "cheio", "viking"],
+    "roupa": {
+      "F": { "pecas": ["top", "legging"], "logo": "VV claro e delicado: top na frente (centro) e nas costas" },
+      "M": { "pecas": ["camiseta", "short"], "logo": "VV claro e delicado: camiseta no peito esquerdo; short na coxa esquerda, perto da barra" },
+      "cor_padrao": "#161617",
+      "cores_sugeridas": ["#161617", "#FFFFFF", "#B3261E", "#E8B923", "#1F3A5F", "#3A3D42", "#2E5E3A", "#FF5A1F"],
+      "cor_do_logo": "automática: #E8E2D8 em roupa escura, #1E2022 em roupa clara (luminância da cor > 0,6)"
+    }
+  },
+  "pendente": [
+    "cabelos, barbas e bigodes em arquivos separados (hoje cada base vem só com o cabelo padrão)",
+    "formas do corpo (do corpo de hoje ao objetivo)",
+    "animações do Mixamo (login da Adobe do Gustavo)",
+    "compressão dos arquivos para o celular (meta: até 5 MB por base)"
+  ]
+}
